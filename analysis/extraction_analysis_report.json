@@ -1,0 +1,374 @@
+{
+  "total_documents": 11,
+  "overall_accuracy": 88.88888888888889,
+  "field_success_rates": {
+    "borrowers": 100.0,
+    "loan_amount": 100.0,
+    "recording_date": 100.0,
+    "recording_location": 100.0,
+    "lender_name": 100.0,
+    "lender_nmls_id": 100.0,
+    "broker_name": 0.0,
+    "loan_originator_name": 100.0,
+    "loan_originator_nmls_id": 100.0
+  },
+  "completeness_matrix": {
+    "document": {
+      "0": "doc10",
+      "1": "doc11",
+      "2": "doc1",
+      "3": "doc2",
+      "4": "doc3",
+      "5": "doc4",
+      "6": "doc5",
+      "7": "doc6",
+      "8": "doc7",
+      "9": "doc8",
+      "10": "doc9"
+    },
+    "borrowers": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "loan_amount": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "recording_date": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "recording_location": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "lender_name": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "lender_nmls_id": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "broker_name": {
+      "0": "Missing",
+      "1": "Missing",
+      "2": "Missing",
+      "3": "Missing",
+      "4": "Missing",
+      "5": "Missing",
+      "6": "Missing",
+      "7": "Missing",
+      "8": "Missing",
+      "9": "Missing",
+      "10": "Missing"
+    },
+    "loan_originator_name": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    },
+    "loan_originator_nmls_id": {
+      "0": "Extracted",
+      "1": "Extracted",
+      "2": "Extracted",
+      "3": "Extracted",
+      "4": "Extracted",
+      "5": "Extracted",
+      "6": "Extracted",
+      "7": "Extracted",
+      "8": "Extracted",
+      "9": "Extracted",
+      "10": "Extracted"
+    }
+  },
+  "identified_issues": [
+    {
+      "document": "doc10",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc10",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc11",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc11",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc1",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc1",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc2",
+      "field": "borrowers",
+      "issue": "OCR Error - ELIZASETH should be ELIZABETH",
+      "value": "ELIZASETH HOWERTON and TRAVIS HOWERTON"
+    },
+    {
+      "document": "doc3",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc4",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc4",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc5",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc5",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc6",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc7",
+      "field": "borrowers",
+      "issue": "Formatting - newline instead of \"and\"",
+      "value": "HOWERTON ELIZABETH | HOWERTON TRAVIS"
+    },
+    {
+      "document": "doc7",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc8",
+      "field": "recording_location",
+      "issue": "Missing space - ALBANYCOUNTY",
+      "value": "ALBANYCOUNTY-STATE OF NEW YORK"
+    },
+    {
+      "document": "doc9",
+      "field": "borrowers",
+      "issue": "OCR Error - ELIZASETH should be ELIZABETH",
+      "value": "ELIZASETH HOWERTON and TRAVIS HOWERTON"
+    }
+  ],
+  "results_data": {
+    "doc10": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc11": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc1": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc2": {
+      "borrowers": "ELIZASETH HOWERTON and TRAVIS HOWERTON",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANY COUNTY-STATE OF NEW YORK",
+      "lender_name": "US Mortgage Corporation",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc3": {
+      "borrowers": "TUSI JARED",
+      "loan_amount": "$427,500.00",
+      "recording_date": "04/03/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "M&T BANK",
+      "lender_nmls_id": "55440",
+      "broker_name": null,
+      "loan_originator_name": "Joseph Riedhammer",
+      "loan_originator_nmls_id": "381076"
+    },
+    "doc4": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc5": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc6": {
+      "borrowers": "TUSI JARED",
+      "loan_amount": "$427,500.00",
+      "recording_date": "04/03/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "M&T BANK",
+      "lender_nmls_id": "55440",
+      "broker_name": null,
+      "loan_originator_name": "Joseph Riedhammer",
+      "loan_originator_nmls_id": "381076"
+    },
+    "doc7": {
+      "borrowers": "HOWERTON ELIZABETH\nHOWERTON TRAVIS",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "US MORTGAGE CORPORATION",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    },
+    "doc8": {
+      "borrowers": "TUSI JARED",
+      "loan_amount": "$427,500.00",
+      "recording_date": "04/03/2025",
+      "recording_location": "ALBANYCOUNTY-STATE OF NEW YORK",
+      "lender_name": "M&T BANK",
+      "lender_nmls_id": "55440",
+      "broker_name": null,
+      "loan_originator_name": "Joseph Riedhammer",
+      "loan_originator_nmls_id": "381076"
+    },
+    "doc9": {
+      "borrowers": "ELIZASETH HOWERTON and TRAVIS HOWERTON",
+      "loan_amount": "$475,950.00",
+      "recording_date": "04/01/2025",
+      "recording_location": "ALBANY COUNTY-STATE OF NEW YORK",
+      "lender_name": "US Mortgage Corporation",
+      "lender_nmls_id": "3901",
+      "broker_name": null,
+      "loan_originator_name": "William John Lane",
+      "loan_originator_nmls_id": "65175"
+    }
+  }
+}

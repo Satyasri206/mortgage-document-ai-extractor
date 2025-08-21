@@ -1,0 +1,17 @@
+# Core PDF & Image Processing
+pdf2image==1.17.0
+Pillow==10.2.0
+
+# OCR
+paddleocr==2.7.0.3
+paddlepaddle==2.6.1
+
+# LangChain + Gemini AI
+langchain==0.1.10
+langchain-google-genai==0.0.9
+google-generativeai==0.3.2
+
+# Utilities
+python-dotenv==1.0.1
+regex==2023.12.25
+tqdm==4.66.2
